@@ -1,22 +1,31 @@
-# Piece of 8 Bits - Line Following Robot
+# Team 4: Piece of 8 Bits - Line Following Robot
+
+Group Members: Derrick, Meng, Nathan, Ryan
 
 Build a simple robot to detect and follow a line by reading photoresistor values.
 
-## Materials used
+## Components used
 1x esp32 s3 mini microcontroller\
 1x L298N motor driver\
 2x motors and wheels\
-1x 9V battery and connector
-
-Circuit Components\
-Wires, 7x Photoresistors, 2x Breadboards, 10k Ohm Resistors, 4x Potentiometers
+1x 9V battery and connector\
+7x Photoresistors\
+2x Breadboards\
+4x Potentiometers\
+Wires, 10k Ohm Resistors
 
 ## Challenge 1 - The setup
 ### 1A - Potentiometers
-We breadboarded a circuit of potentiometers and resistors as control knobs for the robot. 
+Speed and PID controls are handled by 4 potentiometers on a breadboard. Adjusting the speed changes the power being driven to the motors and their direction. PID controls stands for Proportional Integral Derivative controller.
+- Proportion\
+  a
+- Integral\
+  a
+- Derivative\
+  a
 
 ### 1B - Photoresistors
-We breadboarded a circuit of photoresistors and resistors to measure light absorbed on the track into readable signals. 
+7 Photoresistors in an array process light signals. They will be tested on a white surface with a black line as a track.
 
 ### 1C - Motors
 The 2 DC motors are powered by a 9V battery and managed by the L298N will bot.
@@ -33,3 +42,8 @@ Front view\
 
 ## Challenge 3 - Following a Line
 Link to video of line-following: [video](https://drive.google.com/file/d/1iUlGAKrj0Ao34T_yRcJd14qXwlGVA1uB/view?usp=sharing)
+
+## Competition
+
+
+### PID Controls
