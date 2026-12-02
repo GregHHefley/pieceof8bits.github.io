@@ -2,7 +2,7 @@
 Makers: Nathan Bahen, Derrick Kamara, Ryan Liang, and Meng Kang\
 Objective: Build a simple "racecar" robot to detect and follow a line by reading photoresistor values.
 
-## Components used
+## Components Used
 1x esp32 s3 mini microcontroller\
 1x L298N motor driver\
 2x motors and wheels\
