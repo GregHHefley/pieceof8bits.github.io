@@ -29,7 +29,7 @@ Speed and PID controls are handled by 4 potentiometers on a breadboard. Adjustin
 The 2 DC motors are powered by a 9V battery and managed by the L298N will bot.
 
 ### 1D - Robot Chassis
-We added a mount for the ESP32 and extruded the back to give room for other bigger components of the robot. 
+We added a mount for the ESP32 and extruded the back to give room for other components of the robot. 
 
 ## Challenge 2 - Assembling the Robot
 Back view of the robot\
@@ -39,9 +39,22 @@ Front view\
 <img src="https://github.com/GregHHefley/pieceof8bits.github.io/blob/main/assets/front_view.jpeg" width="378" height="504">
 
 ## Challenge 3 - Following a Line
-Link to video of line-following: [video](https://drive.google.com/file/d/1iUlGAKrj0Ao34T_yRcJd14qXwlGVA1uB/view?usp=sharing)
+Here's the [video](https://drive.google.com/file/d/1iUlGAKrj0Ao34T_yRcJd14qXwlGVA1uB/view?usp=sharing) of the functioning robot.
 
-## Competition
+### PID Controls [Ryan pls fill these out]
+PID Values Chosen:\
+How Speed & PID was adjusted for different tracks: 
 
+## Competition 
+Scores & Ranking:\ 
+Track 1 = __ , __\
+Track 2 = __ , __\
+Track 3 = __ , __
 
-### PID Controls
+Video 1, Video 2, Video X...
+
+Team Picture: 
+[Insert Team Picture here]
+
+## Last Week Improvements
+The breadboard with photoresistors on the front of the robot slid off of the duck tape, so we taped it on again. As a result, the photoresistors were aligned differently and we readjusted them and the PID controls on the seeding day before the final competition. The potentiometers were arranged in a different order than what was instructed, so we had to account for that as well. We wish we could have spotted batteries not working before spending extra time troubleshooting different issues. 
