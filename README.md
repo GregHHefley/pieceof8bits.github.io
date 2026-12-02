@@ -1,8 +1,6 @@
-# Team 4: Piece of 8 Bits - Line Following Robot
-
-Group Members: Derrick, Meng, Nathan, Ryan
-
-Build a simple robot to detect and follow a line by reading photoresistor values.
+# Team 4: Piece of 8 Bits - Line Following Robot 
+Makers: Nathan Bahen, Derrick Kamara, Ryan Liang, and Meng Kang
+Objective: Build a simple "racecar" robot to detect and follow a line by reading photoresistor values.
 
 ## Components used
 1x esp32 s3 mini microcontroller\
