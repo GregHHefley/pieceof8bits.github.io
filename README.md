@@ -45,6 +45,9 @@ Here's the [video](https://drive.google.com/file/d/1iUlGAKrj0Ao34T_yRcJd14qXwlGV
 PID Values Chosen:\
 How Speed & PID was adjusted for different tracks: 
 
+## Poster
+<img width="1280" height="1920" alt="5a382483df20cdc27d144e7e51aa2732" src="https://github.com/user-attachments/assets/6c0302fd-d7fd-48c5-866a-b73d015e1b27" />
+
 ## Competition 
 Scores & Ranking:\ 
 Track 1 = __ , __\
