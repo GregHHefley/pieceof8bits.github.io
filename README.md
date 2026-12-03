@@ -15,12 +15,12 @@ Wires, 10k Ohm Resistors
 ## Challenge 1 - The setup
 ### 1A - Potentiometers
 Speed and PID controls are handled by 4 potentiometers on a breadboard. Adjusting the speed changes the power being driven to the motors and their direction. PID controls stands for Proportional Integral Derivative controller.
-- Proportion\
-  a
+- Proportional\
+  Correction based on the error and proportional gain, which determines how aggressively the robot adjusts for error.
 - Integral\
-  a
+  Takes an integral over a period of time to stabilize the robot's correction.
 - Derivative\
-  a
+  Takes the derivative to predict the movement of the robot to correct error.
 
 ### 1B - Photoresistors
 7 Photoresistors in an array process light signals. They will be tested on a white surface with a black line as a track.
@@ -57,4 +57,4 @@ Team Picture:
 [Insert Team Picture here]
 
 ## Last Week Improvements
-The breadboard with photoresistors on the front of the robot slid off of the duck tape, so we taped it on again. As a result, the photoresistors were aligned differently and we readjusted them and the PID controls on the seeding day before the final competition. The potentiometers were arranged in a different order than what was instructed, so we had to account for that as well. We wish we could have spotted batteries not working before spending extra time troubleshooting different issues. 
+The breadboard with photoresistors on the front of the robot slid off of the duck tape, so we taped it on again. As a result, the photoresistors were aligned differently and we readjusted them and the PID controls on the seeding day before the final competition. The potentiometers were arranged in a different order than what was instructed, so we had to account for that as well. We wish we could have spotted batteries not working before spending extra time troubleshooting different issues. During testing, the robot was found to momentarily spin the wheels backwards at full speed and would also sometimes fail to turn right on the track. This was caused by the photoresistors reading too much error and being poorly aligned. A simple fix was to position the photoresistors closer to the surface and straighten them out.
