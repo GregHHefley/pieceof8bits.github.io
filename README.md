@@ -42,8 +42,16 @@ Front view\
 Here's the [video](https://drive.google.com/file/d/1iUlGAKrj0Ao34T_yRcJd14qXwlGVA1uB/view?usp=sharing) of the functioning robot.
 
 ### PID Controls [Ryan pls fill these out]
-PID Values Chosen:\
-How Speed & PID was adjusted for different tracks: 
+PID Values Chosen:
+
+Drag Race\
+<img src="https://github.com/GregHHefley/pieceof8bits.github.io/blob/main/assets/drag_race.jpeg" width="378" height="504">
+
+Frequency Sweep\
+<img src="https://github.com/GregHHefley/pieceof8bits.github.io/blob/main/assets/frequency_sweep.jpeg" width="378" height="504">
+
+Circuit\
+<img src="https://github.com/GregHHefley/pieceof8bits.github.io/blob/main/assets/circuit.jpeg" width="378" height="504">
 
 ## Poster
 <img width="1280" height="1920" alt="5a382483df20cdc27d144e7e51aa2732" src="https://github.com/user-attachments/assets/6c0302fd-d7fd-48c5-866a-b73d015e1b27" />
