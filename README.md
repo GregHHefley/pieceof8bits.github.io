@@ -41,16 +41,16 @@ Front view\
 ## Challenge 3 - Following a Line
 Here's the [video](https://drive.google.com/file/d/1iUlGAKrj0Ao34T_yRcJd14qXwlGVA1uB/view?usp=sharing) of the functioning robot.
 
-### PID Controls [Ryan pls fill these out]
+### PID Controls
 PID Values Chosen:
 
-Drag Race\
+Drag Race (max speed, low P, low I)\
 <img src="https://github.com/GregHHefley/pieceof8bits.github.io/blob/main/assets/drag_race.jpeg" width="378" height="504">
 
-Frequency Sweep\
+Frequency Sweep (mid speed, mid P, low I, high D)\
 <img src="https://github.com/GregHHefley/pieceof8bits.github.io/blob/main/assets/frequency_sweep.jpeg" width="378" height="504">
 
-Circuit\
+Circuit (high speed, mid P, mid I, low D)\
 <img src="https://github.com/GregHHefley/pieceof8bits.github.io/blob/main/assets/circuit.jpeg" width="378" height="504">
 
 ## Poster
@@ -62,10 +62,12 @@ Track 1 = __ , __\
 Track 2 = __ , __\
 Track 3 = __ , __
 
-Video 1, Video 2, Video X...
+https://github.com/user-attachments/assets/76757c7b-8761-4073-b02d-407d3c00770c
 
-Team Picture: 
-[Insert Team Picture here]
+[all race videos](https://drive.google.com/drive/folders/1tYvF0fD49bw4tg9sZu97O98dqlC_DcNd?usp=sharing)
+
+Team Picture:\
+<img src="https://github.com/GregHHefley/pieceof8bits.github.io/blob/main/assets/group.jpeg" width="378" height="504">
 
 ## Last Week Improvements
 The breadboard with photoresistors on the front of the robot slid off of the duck tape, so we taped it on again. As a result, the photoresistors were aligned differently and we readjusted them and the PID controls on the seeding day before the final competition. The potentiometers were arranged in a different order than what was instructed, so we had to account for that as well. We wish we could have spotted batteries not working before spending extra time troubleshooting different issues. During testing, the robot was found to momentarily spin the wheels backwards at full speed and would also sometimes fail to turn right on the track. This was caused by the photoresistors reading too much error and being poorly aligned. A simple fix was to position the photoresistors closer to the surface and straighten them out.
