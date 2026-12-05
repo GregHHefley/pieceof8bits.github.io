@@ -57,10 +57,10 @@ Circuit (high speed, mid P, mid I, low D)\
 <img width="1280" height="1920" alt="5a382483df20cdc27d144e7e51aa2732" src="https://github.com/user-attachments/assets/6c0302fd-d7fd-48c5-866a-b73d015e1b27" />
 
 ## Competition 
-Scores & Ranking:\ 
-Track 1 = __ , __\
-Track 2 = __ , __\
-Track 3 = __ , __
+Scores & Ranking:\
+Loop Track = 8th , 12.12 laps\
+Drag Race = 9th , 15.87 s\
+Frequency Sweep = 7th , 4.5 levels, 29.50 s
 
 https://github.com/user-attachments/assets/76757c7b-8761-4073-b02d-407d3c00770c
 
